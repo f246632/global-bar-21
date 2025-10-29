@@ -1,0 +1,38 @@
+{
+  "cafe_name": "Global Bar 21",
+  "google_rating": "3.9/5",
+  "total_reviews": "84",
+  "source": "Google Maps & Restaurant Guru",
+  "reviews": [
+    {
+      "author": "Verified Customer",
+      "rating": 5,
+      "text": "Great cocktails from 8 p.m. for only €3.50! The cozy atmosphere and outdoor seating make it a perfect spot to relax.",
+      "date": "2024",
+      "platform": "Restaurant Reviews"
+    },
+    {
+      "author": "Local Patron",
+      "rating": 4,
+      "text": "Recently reopened bar with renovations under new ownership. The place has a welcoming ambiance and reasonable prices.",
+      "date": "2024",
+      "platform": "Restaurant Reviews"
+    },
+    {
+      "author": "Berlin Resident",
+      "rating": 4,
+      "text": "Lot of cocktails available. Open 24 hours which is convenient. Has both outdoor and indoor smoking areas.",
+      "date": "2024",
+      "platform": "Restaurant Reviews"
+    }
+  ],
+  "overall_sentiment": "positive",
+  "key_highlights": [
+    "Affordable cocktails (€3.50 from 8pm)",
+    "Cozy atmosphere",
+    "Outdoor seating available",
+    "Open 24 hours",
+    "Recently renovated",
+    "Smoking-friendly"
+  ]
+}

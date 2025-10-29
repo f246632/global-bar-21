@@ -1,0 +1,111 @@
+{
+  "cafe_name": "Global Bar 21",
+  "categories": [
+    {
+      "name": "Signature Cocktails",
+      "description": "Handcrafted cocktails by our expert mixologists",
+      "items": [
+        {
+          "name": "Classic Mojito",
+          "description": "White rum, fresh mint, lime, sugar, soda water",
+          "price": "€3.50",
+          "special": "Happy Hour Special (8pm onwards)"
+        },
+        {
+          "name": "Berlin Mule",
+          "description": "Vodka, ginger beer, lime, fresh mint",
+          "price": "€3.50",
+          "special": "Happy Hour Special (8pm onwards)"
+        },
+        {
+          "name": "Aperol Spritz",
+          "description": "Aperol, prosecco, soda water, orange slice",
+          "price": "€3.50",
+          "special": "Happy Hour Special (8pm onwards)"
+        },
+        {
+          "name": "Cosmopolitan",
+          "description": "Vodka, triple sec, cranberry juice, lime",
+          "price": "€6.50"
+        },
+        {
+          "name": "Old Fashioned",
+          "description": "Bourbon, bitters, sugar, orange peel",
+          "price": "€7.00"
+        }
+      ]
+    },
+    {
+      "name": "Beer Selection",
+      "description": "Local and international beers",
+      "items": [
+        {
+          "name": "Berliner Pilsner",
+          "description": "Classic Berlin-style pilsner",
+          "price": "€3.50"
+        },
+        {
+          "name": "Craft Beer Selection",
+          "description": "Rotating selection of local craft beers",
+          "price": "€4.50-€6.00"
+        },
+        {
+          "name": "International Beers",
+          "description": "Premium imported beers",
+          "price": "€4.00-€7.00"
+        }
+      ]
+    },
+    {
+      "name": "Spirits & Premium Drinks",
+      "description": "Premium spirits and specialty drinks",
+      "items": [
+        {
+          "name": "Rum Selection",
+          "description": "Premium rums from around the world",
+          "price": "€5.00-€12.00"
+        },
+        {
+          "name": "Whiskey Collection",
+          "description": "Fine whiskeys and bourbons",
+          "price": "€6.00-€15.00"
+        },
+        {
+          "name": "Vodka Selection",
+          "description": "Premium vodkas",
+          "price": "€4.00-€10.00"
+        }
+      ]
+    },
+    {
+      "name": "Non-Alcoholic",
+      "description": "Refreshing non-alcoholic options",
+      "items": [
+        {
+          "name": "Fresh Juices",
+          "description": "Orange, apple, cranberry",
+          "price": "€3.00"
+        },
+        {
+          "name": "Soft Drinks",
+          "description": "Cola, lemonade, tonic water",
+          "price": "€2.50"
+        },
+        {
+          "name": "Coffee & Tea",
+          "description": "Espresso, cappuccino, various teas",
+          "price": "€2.00-€3.50"
+        }
+      ]
+    }
+  ],
+  "special_offers": {
+    "happy_hour": {
+      "time": "From 8:00 PM",
+      "description": "Selected cocktails for only €3.50",
+      "days": "Every day"
+    }
+  },
+  "price_range": "€1-€10 per drink",
+  "payment_methods": ["Cash", "Card"]
+}
